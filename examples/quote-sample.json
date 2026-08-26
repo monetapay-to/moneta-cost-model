@@ -1,0 +1,11 @@
+{
+  "_comment": "Shape of a swap quote response, used by costFromQuote(). Values are illustrative. Fetch a real one and read fee_breakdown.gas_cost_usd off it.",
+  "from_token": "USDC",
+  "to_token": "MYRT",
+  "amount": "100",
+  "gas_mode": "pay_more",
+  "fee_breakdown": {
+    "gas_cost_usd": "1.00",
+    "gas_cost_from_token": "1.00"
+  }
+}
