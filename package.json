@@ -1,0 +1,11 @@
+{
+  "name": "moneta-cost-model",
+  "version": "0.1.0",
+  "description": "What a payment on Sera actually costs, and who pays it. Zero dependencies, no network calls.",
+  "main": "src/cost.js",
+  "bin": { "moneta-cost": "src/cli.js" },
+  "scripts": { "test": "node test/cost.test.js", "example": "node src/cli.js --invoice 230 --from USDC --to MYRT --swap-cost 4.30 --vs 0.03" },
+  "keywords": ["sera", "stablecoins", "payments", "foreign-exchange", "built-on-sera"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
