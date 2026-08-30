@@ -146,6 +146,16 @@ Everything above came from primary sources, read in August 2026:
 
 If any of these change, the tests here should be the first thing that fails.
 
+## Running this against live rates
+
+The defaults above are placeholders. Real numbers come from a live quote.
+
+If you do not have a Sera account yet, this is my referral link:
+https://g.sera.cx/9Lf9dd8it4
+
+It is a referral link, so it credits me if you sign up and trade. The plain
+documentation links are in Sources above if you would rather not use it.
+
 ## Licence
 
 MIT.
